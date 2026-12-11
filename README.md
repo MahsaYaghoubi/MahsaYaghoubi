@@ -1,11 +1,8 @@
-- 👋 Hi, I’m @MahsaYaghoubi
-- 👀 I’m interested in Programming.
-- 🌱 I’m currently learning HTML, CSS, Bootstrap, Js, Jquery
+### Hi, I’m Mahsa Yaghoubi (@MahsaYaghoubi) 👋
 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me 09119336229
+I'm a web developer and continuous learner focused on building clean, responsive, and user-centric web applications across both front-end and back-end stacks.
 
-<!---
-MahsaYaghoubi/MahsaYaghoubi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎓 **Currently Studying:** Harvard CS50’s Web Programming with Python and JavaScript
+- 💻 **Core Skills:** HTML5, CSS3, JavaScript (ES6+), Bootstrap, PHP, Laravel, WordPress
+- 🌱 **Exploring Next:** Python, Django, REST APIs, and Modern Front-End Frameworks
+- 💞️ **Looking to collaborate on:** Full-stack web applications, educational platforms, and open-source web tools
